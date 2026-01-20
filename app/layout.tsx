@@ -7,11 +7,13 @@ import { getSiteContent } from "../lib/sanity";
 
 const anek = Anek_Latin({
   subsets: ["latin"],
+  weight: ["400", "500", "600", "700"],
   variable: "--font-heading",
   display: "swap"
 });
 const sora = Sora({
   subsets: ["latin"],
+  weight: ["300", "400", "500", "600", "700"],
   variable: "--font-body",
   display: "swap"
 });
